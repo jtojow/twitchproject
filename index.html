@@ -1,1 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ssh_tojo Twitch Stream</title>
+    <style>
+        body {
+            background-color: #18181b; /* Standard Twitch dark mode background */
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .twitch-video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 1200px; /* Prevents the video from getting too massive on large monitors */
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.6); /* Adds a subtle shadow behind the player */
+        }
+        
+        .twitch-video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
 
+    <!-- Responsive Twitch Embed Container -->
+    <div class="twitch-video-wrapper">
+        <iframe
+            src="https://player.twitch.tv/?channel=ssh_tojo&parent=jtojow.github.io&muted=true"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</body>
+</html>
